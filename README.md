@@ -1,16 +1,65 @@
-# React + Vite
+# COB.TV — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> "We are all chimeras, theorized and fabricated hybrids of machine and organism."  
+> — Donna Haraway, A Cyborg Manifesto
 
-Currently, two official plugins are available:
+Interface web do projeto COB.TV (Central Online Ballroom) — um cyberarchive vivo da cultura Ballroom no Centro-Oeste brasileiro.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## sobre
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+COB.TV é um organismo híbrido: parte plataforma, parte arquivo, parte corpo em movimento.  
+Este frontend é a pele digital que torna o acervo visível — construída com React, estilizada com as cores da bandeira trans, e conectada a uma API que persiste memória.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## tecnologias
+
+- React 19 + Vite
+- Tailwind CSS
+- React Router
+- JWT (autenticação)
+
+---
+
+## como rodar
+
+1. Clone o repositório
+
+2. Instale as dependências:
+
+```bash
+npm install
+```
+
+3. Crie um arquivo `.env` com:
+
+```env
+VITE_API_URL=http://127.0.0.1:8000
+```
+
+4. Suba o servidor de desenvolvimento:
+
+```bash
+npm run dev
+```
+
+5. Acesse em http://localhost:5174
+
+> o backend precisa estar rodando. veja [cob-tv-back](https://github.com/tibaji/cob-tv-back).
+
+---
+
+## estrutura
+
+```
+src/
+  components/    — componentes reutilizáveis
+  pages/         — páginas da aplicação
+  hooks/         — custom hooks
+```
+
+---
+
+*feito com afeto, código e muito voguing.*
